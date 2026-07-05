@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 CVForge AI
 
-## Getting Started
+**Build a job-ready CV in minutes with AI.**
 
-First, run the development server:
+CVForge AI is a modern web application that leverages OpenAI's GPT-4o-mini to help job seekers create perfectly tailored CVs, cover letters, and ATS keyword analyses. Whether you are starting from scratch or improving an existing resume, CVForge AI optimizes your materials for your target job description.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![CVForge AI Preview](https://via.placeholder.com/800x400?text=CVForge+AI+-+Next.js+%2B+OpenAI) ## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Generate from Scratch:** Fill out a structured form with your background and target job description to get a complete, tailored CV and Cover Letter.
+- **Improve Existing CV:** Paste your current, unformatted CV text and a target job description, and the AI will rewrite and optimize it.
+- **ATS Keyword Analysis:** Every generation includes an analysis of ATS (Applicant Tracking System) keywords to ensure your CV gets past automated filters.
+- **One-Click Export:** Easily copy the generated Markdown or download it directly as a `.txt` file.
+- **Fully Responsive UI:** Built with Tailwind CSS for a seamless experience on desktop and mobile.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Language:** TypeScript
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Markdown Rendering:** `react-markdown` & `@tailwindcss/typography`
+- **AI Integration:** [OpenAI API](https://openai.com/api/) (GPT-4o-mini)
+- **Deployment:** [Vercel](https://vercel.com/)
 
-## Learn More
+## 💻 Getting Started (Local Development)
 
-To learn more about Next.js, take a look at the following resources:
+Follow these steps to run the project locally.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+- An OpenAI API Key
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/your-username/cvforge-ai.git](https://github.com/your-username/cvforge-ai.git)
+   cd cvforge-ai
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   Install dependencies
+    npm install
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   Set up environment variables
+    Create a .env.local file in the root directory and add your OpenAI API key:
+    OPENAI_API_KEY=your_openai_api_key_here
+
+    Run the development server
+        npm run dev
+
+    Open the app
+        Navigate to http://localhost:3000 in your browser.
